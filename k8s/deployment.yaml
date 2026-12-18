@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: nodejs-dashboard
-          image: IMAGE_PLACEHOLDER
+          image: akashjagdale177/nodejs-gitops-cicd:67b164e359eeb4a782b15d15a808cd947a568454
           imagePullPolicy: Always
           ports:
             - name: http
