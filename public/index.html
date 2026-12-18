@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d19">
+  <title>Node.js GitOps | DevOps Dashboard</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-icon">N</div>
+        <div>
+          <h2>NodeGitOps</h2>
+          <span>DEVOPS PLATFORM</span>
+        </div>
+      </div>
+
+      <div class="nav-label">WORKSPACE</div>
+      <a class="nav-item active" href="/">◈ &nbsp; Overview</a>
+      <a class="nav-item" href="#pipeline">⇢ &nbsp; CI/CD Pipeline</a>
+      <a class="nav-item" href="#technology">▦ &nbsp; Technologies</a>
+
+      <div class="sidebar-bottom">
+        <div class="online-dot"></div>
+        <div>
+          <strong>Application Monitor</strong>
+          <span>Live process status</span>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <div class="breadcrumb">Workspace / Overview</div>
+          <h1>DevOps Dashboard</h1>
+        </div>
+        <div class="top-status"><span></span> SYSTEM MONITOR</div>
+      </header>
+
+      <section class="welcome">
+        <div>
+          <div class="eyebrow">CLOUD NATIVE APPLICATION</div>
+          <h2>Automate. Deploy. Monitor.</h2>
+          <p>A Node.js application powered by CI/CD and GitOps automation.</p>
+        </div>
+        <div class="welcome-symbol">⌘</div>
+      </section>
+
+      <section class="section-heading">
+        <div>
+          <h2>Application Overview</h2>
+          <p>Live information from the running Node.js process</p>
+        </div>
+        <button id="refreshBtn">↻ Refresh</button>
+      </section>
+
+      <section class="stats-grid">
+        <article class="stat-card">
+          <div class="stat-label">APPLICATION STATUS</div>
+          <div class="stat-value" id="appStatus">Checking...</div>
+          <div class="stat-foot">● Runtime health</div>
+        </article>
+        <article class="stat-card">
+          <div class="stat-label">APP VERSION</div>
+          <div class="stat-value" id="appVersion">--</div>
+          <div class="stat-foot">Release information</div>
+        </article>
+        <article class="stat-card">
+          <div class="stat-label">ENVIRONMENT</div>
+          <div class="stat-value" id="environment">--</div>
+          <div class="stat-foot">Execution environment</div>
+        </article>
+        <article class="stat-card">
+          <div class="stat-label">PROCESS UPTIME</div>
+          <div class="stat-value" id="uptime">--</div>
+          <div class="stat-foot">Current process uptime</div>
+        </article>
+      </section>
+
+      <section class="content-grid">
+        <article class="panel" id="pipeline">
+          <div class="panel-heading">
+            <div>
+              <h2>CI/CD Pipeline</h2>
+              <p>Automated software delivery workflow</p>
+            </div>
+            <span class="tag">GITOPS</span>
+          </div>
+          <div id="pipelineList" class="pipeline-list">
+            <div class="loading">Loading pipeline configuration...</div>
+          </div>
+        </article>
+
+        <article class="panel">
+          <div class="panel-heading">
+            <div>
+              <h2>Runtime Details</h2>
+              <p>Current application instance</p>
+            </div>
+          </div>
+          <div class="details-list">
+            <div><span>Hostname</span><strong id="hostname">--</strong></div>
+            <div><span>Platform</span><strong id="platform">--</strong></div>
+            <div><span>Started At</span><strong id="startedAt">--</strong></div>
+            <div><span>Health Endpoint</span><strong class="healthy">/health</strong></div>
+          </div>
+        </article>
+      </section>
+
+      <section class="panel technology-panel" id="technology">
+        <div class="panel-heading">
+          <div>
+            <h2>Technology Stack</h2>
+            <p>Tools used in this cloud-native project</p>
+          </div>
+        </div>
+        <div class="tech-grid">
+          <div class="tech-card"><span>⌘</span><strong>GitHub</strong><small>Source Control</small></div>
+          <div class="tech-card"><span>⚙</span><strong>Actions</strong><small>CI Automation</small></div>
+          <div class="tech-card"><span>◈</span><strong>Docker</strong><small>Containerization</small></div>
+          <div class="tech-card"><span>⬡</span><strong>Docker Hub</strong><small>Image Registry</small></div>
+          <div class="tech-card"><span>☸</span><strong>Kubernetes</strong><small>Orchestration</small></div>
+          <div class="tech-card"><span>◉</span><strong>Argo CD</strong><small>GitOps Delivery</small></div>
+        </div>
+      </section>
+
+      <footer>
+        <span>NodeGitOps Dashboard</span>
+        <span>Built with Node.js · Express · Kubernetes · Argo CD</span>
+      </footer>
+    </main>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
